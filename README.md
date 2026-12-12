@@ -239,6 +239,51 @@ SQL queries, database concepts and operations.
 <br/>
 
 <!-- ===================================================== -->
+<!--                  GITHUB STATISTICS                    -->
+<!-- ===================================================== -->
+
+<hr/>
+
+<div align="center">
+
+<h2>📊 GITHUB STATISTICS</h2>
+
+<p>
+  <i>A snapshot of my coding activity and development journey.</i>
+</p>
+
+<br/>
+
+<!-- GITHUB STATS -->
+
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=divya4764&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;bg_color=0D1117&amp;title_color=9B7EDE&amp;text_color=E6EDF3&amp;icon_color=38BDF8&amp;border_color=30363D"
+  alt="Divya's GitHub Statistics"
+/>
+
+<!-- TOP LANGUAGES -->
+
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya4764&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=9B7EDE&amp;text_color=E6EDF3&amp;border_color=30363D"
+  alt="Divya's Most Used Programming Languages"
+/>
+
+<br/><br/>
+
+<i>Consistent learning. Continuous improvement.</i>
+
+</div>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--               END GITHUB STATISTICS                   -->
+<!-- ===================================================== -->
+
+
+<!-- ===================================================== -->
 <!--                 CURRENT FOCUS                         -->
 <!-- ===================================================== -->
 
