@@ -17,7 +17,7 @@
 - 🎓 Integrated BCA-MCA student at IIPS, DAVV, Indore.
 - 💻 Exploring software development with C,C++,MySQL and Python.
 - 🤖 Interested in Artificial Intelligence and emerging technologies.
-- 🚀 Working on building practical solutions through start-ups like Admeasy AI ,SchoolEazy.
+- 🚀 Working on building practical solutions through start-ups like Admeasy AI ,Schoolzy.
 - 📚 Continuously learning, experimenting and improving my skills.
 
 
