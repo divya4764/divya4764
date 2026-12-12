@@ -43,3 +43,73 @@ Artificial Intelligence • Software Development • Problem Solving
 
 ---
 
+---
+
+<div align="center">
+
+## 🚀 FEATURED PROJECTS
+
+*Learning, building and creating practical solutions.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+
+<td width="50%" valign="top" align="center">
+
+<img src="./20850.png" width="100" alt="Admeasy AI Logo"/>
+
+### Admeasy AI
+
+An AI-focused product exploring intelligent workflows, automation and technology-driven solutions.
+
+**Focus:** Artificial Intelligence · Automation
+
+</td>
+
+
+### 🏫 Schoolzy
+
+An education technology product focused on digital solutions for schools.
+
+**Focus:** EdTech · School Solutions
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Data Structures Lab
+
+Academic C++ implementations covering fundamental data structures and programming concepts.
+
+**Tech:** C++
+
+<a href="https://github.com/divya4764/IC-2K25-29-DS-Divya_Yadav">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ DBMS Lab
+
+Database practical exercises covering SQL queries and database management concepts.
+
+**Tech:** MySQL · SQL
+
+<a href="https://github.com/divya4764/IC-2K25-29-DBMS-Divya_Yadav">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+
