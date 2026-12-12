@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**divya4764/divya4764** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# DIVYA YADAV
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Aspiring Software Developer | AI Enthusiast
+
+Building ideas into practical solutions through code.
+
+[![GitHub](https://img.shields.io/badge/GitHub-divya4764-181717?style=for-the-badge&logo=github)](https://github.com/divya4764)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Integrated BCA-MCA student at IIPS, DAVV, Indore.
+- 💻 Exploring software development with C++ and Python.
+- 🤖 Interested in Artificial Intelligence and emerging technologies.
+- 🚀 Working on building practical solutions through start-ups like Admeasy AI ,SchoolEazy.
+- 📚 Continuously learning, experimenting and improving my skills.
