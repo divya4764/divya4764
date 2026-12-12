@@ -47,69 +47,136 @@ Artificial Intelligence • Software Development • Problem Solving
 
 <div align="center">
 
-## 🚀 FEATURED PROJECTS
+<!-- ================= FEATURED PROJECTS ================= -->
 
-*Learning, building and creating practical solutions.*
+<hr/>
+
+<div align="center">
+
+<h2>🚀 FEATURED PROJECTS</h2>
+
+<p>
+  <i>Turning ideas into technology-driven solutions.</i>
+</p>
 
 </div>
 
-<table>
+<br/>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
 
+<!-- ADMEASY AI -->
 
-<td width="50%" valign="top" align="center">
+<td width="50%" align="center" valign="top">
 
-<img src="./20850.png" width="100" alt="Admeasy AI Logo"/>
+<img src="./admeasy-ai.png"
+     width="100"
+     alt="Admeasy AI Logo"/>
 
-### Admeasy AI
+<h3>🤖 Admeasy AI</h3>
 
-An AI-focused product exploring intelligent workflows, automation and technology-driven solutions.
+<p>
+An AI-focused product exploring intelligent workflows,
+automation and technology-driven solutions.
+</p>
 
-**Focus:** Artificial Intelligence · Automation
+<br/>
+
+<img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Automation-9333EA?style=flat-square"/>
+
+<br/><br/>
+
+<b>PRODUCT • ARTIFICIAL INTELLIGENCE</b>
 
 </td>
 
+<!-- SCHOOLZY -->
 
-### 🏫 Schoolzy
+<td width="50%" align="center" valign="top">
 
-An education technology product focused on digital solutions for schools.
+<h3>🏫 Schoolzy</h3>
 
-**Focus:** EdTech · School Solutions
+<p>
+An education technology product focused on
+digital solutions and school management workflows.
+</p>
+
+<br/>
+
+<img src="https://img.shields.io/badge/EdTech-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Technology-0EA5E9?style=flat-square"/>
+
+<br/><br/>
+
+<b>PRODUCT • EDUCATION TECHNOLOGY</b>
 
 </td>
+
 </tr>
 
 <tr>
-<td width="50%" valign="top">
 
-### 💻 Data Structures Lab
+<!-- DATA STRUCTURES -->
 
-Academic C++ implementations covering fundamental data structures and programming concepts.
+<td width="50%" valign="top" align="center">
 
-**Tech:** C++
+<h3>💻 Data Structures Lab</h3>
+
+<p>
+Academic C++ implementations covering fundamental
+data structures, algorithms and programming concepts.
+</p>
+
+<br/>
+
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+
+<br/><br/>
 
 <a href="https://github.com/divya4764/IC-2K25-29-DS-Divya_Yadav">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
-<td width="50%" valign="top">
 
-### 🗄️ DBMS Lab
+<!-- DBMS -->
 
-Database practical exercises covering SQL queries and database management concepts.
+<td width="50%" valign="top" align="center">
 
-**Tech:** MySQL · SQL
+<h3>🗄️ DBMS Practical</h3>
+
+<p>
+Database management practical exercises covering
+SQL queries, database concepts and operations.
+</p>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square"/>
+
+<br/><br/>
 
 <a href="https://github.com/divya4764/IC-2K25-29-DBMS-Divya_Yadav">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+
 </tr>
 </table>
 
----
+<br/>
 
+<div align="center">
+
+<i>More projects and experiments coming soon...</i>
+
+</div>
+
+<hr/>
+
+<!-- ================= END FEATURED PROJECTS ================= -->
 
