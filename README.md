@@ -19,3 +19,27 @@
 - 🤖 Interested in Artificial Intelligence and emerging technologies.
 - 🚀 Working on building practical solutions through start-ups like Admeasy AI ,SchoolEazy.
 - 📚 Continuously learning, experimenting and improving my skills.
+
+
+---
+
+<div align="center">
+
+## 🛠️ TECH STACK & TOOLS
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,python" />
+
+### 🗄️ Database & Development Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+
+### 🌱 Currently Exploring
+
+Artificial Intelligence • Software Development • Problem Solving
+
+</div>
+
+---
+
