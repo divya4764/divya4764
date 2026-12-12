@@ -3,17 +3,14 @@
 
 # DIVYA YADAV
 
-### Aspiring Software Developer | AI Enthusiast
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=9B7EDE&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;C%2B%2B+%7C+Python+Programmer;AI+%26+Technology+Enthusiast;Building+Ideas+Into+Solutions" alt="Typing SVG" />
+</a>
 
-Building ideas into practical solutions through code.
-
-[![GitHub](https://img.shields.io/badge/GitHub-divya4764-181717?style=for-the-badge&logo=github)](https://github.com/divya4764)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/)
+**Integrated BCA-MCA Student | IIPS, DAVV**
 
 </div>
 
----
 
 ## 👩‍💻 About Me
 
