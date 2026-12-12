@@ -237,7 +237,6 @@ SQL queries, database concepts and operations.
 </div>
 
 <br/>
-
 <!-- ===================================================== -->
 <!--                  GITHUB STATISTICS                    -->
 <!-- ===================================================== -->
@@ -254,23 +253,37 @@ SQL queries, database concepts and operations.
 
 <br/>
 
+<table>
+<tr>
+
 <!-- GITHUB STATS -->
 
+<td width="50%" align="center" valign="middle">
+
 <img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=divya4764&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;bg_color=0D1117&amp;title_color=9B7EDE&amp;text_color=E6EDF3&amp;icon_color=38BDF8&amp;border_color=30363D"
+  src="https://github-readme-stats.vercel.app/api?username=divya4764&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0D1117&amp;title_color=9B7EDE&amp;text_color=E6EDF3&amp;icon_color=38BDF8&amp;border_color=30363D"
   alt="Divya's GitHub Statistics"
+  width="100%"
 />
 
-<!-- TOP LANGUAGES -->
+</td>
+
+<!-- MOST USED LANGUAGES -->
+
+<td width="50%" align="center" valign="middle">
 
 <img
-  width="49%"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya4764&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=9B7EDE&amp;text_color=E6EDF3&amp;border_color=30363D"
-  alt="Divya's Most Used Programming Languages"
+  alt="Divya's Most Used Languages"
+  width="100%"
 />
 
-<br/><br/>
+</td>
+
+</tr>
+</table>
+
+<br/>
 
 <i>Consistent learning. Continuous improvement.</i>
 
